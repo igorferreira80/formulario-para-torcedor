@@ -9,31 +9,57 @@
 </head>
 <body>
     <main>
+        <div class="container">
         <h1>Cadastro de Torcedor</h1>
 
         <form action="#" aria-multiselectable="post">
             <label for="mame">Digite seu Nome</label>
-            <input type="text" id="name torcedor" placeholder="Digite seu nome">
+            <input type="text" id="name torcedor" placeholder="Digite seu nome" required>
 
             <label for="CPF">Digite seu CPF</label>
-            <input type="text" id="CPF" placeholder="Digite seu cpf">   
-
-            <label for="Time">Qual seu Time Do Coração</label>
-            <select name="Time" id="name">Torcedor</select>
-
-
-         
+            <input type="text" id="CPF" placeholder="Digite seu cpf" required>
+            
+            
 
 
-
-
-
+            <select id="timeTorcedor" name="timeTorcedor" required>
+                 <option value="">Selecione seu time</option>    
+                 <option value="atletico">Atlético-MG </option>
+                 <option value="atletico">Bahia </option>  
+                 <option value="atletico">Botafogo </option>  
+                 <option value="atletico">Ceará </option>  
+                 <option value="atletico">Corinthians</option>  
+                 <option value="atletico">Flamengo </option>  
+                 <option value="atletico">Fluminense</option>  
+                 <option value="atletico">Fortaleza </option>  
+                 <option value="atletico">Internacional </option>  
+                 <option value="atletico">Juventude </option>  
+                 <option value="atletico">Palmeiras </option>  
+                 <option value="atletico">Red Bull Bragantino
+                </option>  
+                 <option value="atletico">Santos </option>  
+                 <option value="atletico">São Paulo </option>  
+                 <option value="atletico">Sport</option>  
+                 <option value="atletico">Vasco da Gama</option>  
+                 <option value="atletico">Vitória</option>  
+               
+             </select>
+             
         </form>
 
+                 <input type="radio" id="" name="vehicle1" value="Qual é seu Time">
+                <label for="radio"> raramente</label><br>
+                <input type="radio" id="vehicle2" name="vehicle2" value="voce tem a camisa do time">
+                <label for="radio"> sempre</label><br>
+                <input type="radio" id="vehicle3" name="vehicle3" value="e frequentador de esta">
+                <label for="radio"> nunca fui</label><br><br>
+                <input type="submit" value="Submit">
 
 
 
-
+        
+            </div>
+        
 
 
     </main>
